@@ -1,7 +1,7 @@
 # OEIS A000170: asymptotic constants (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 2 Dec 2026).
+**OEIS status: not submitted** (lab registry, 3 Dec 2026).
 
 - [A000170](https://oeis.org/A000170), asymptotic constants 0.944 / 2.570, not 0.90 / 2.54 (Simkin): **not-for-oeis** (2026-11-29: 29 Nov 2026: closed without an edit. It could enter only as comment text; the entry already carries Simkin's theorem and the limit, so a reader has the right constants. Alex, 29 Nov 2026: «там где правка уровня "поправить коммент" или оставить свой коммент - выкидывай, по моему это мелочи»; the guide agrees for this record). Certificate: partial.
 
